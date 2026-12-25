@@ -12,6 +12,8 @@ Masters of Science in Data Science Thesis
 
 School of Professional Studies, Northwestern University
 
+[In review at Springer Nature](https://doi.org/10.21203/rs.3.rs-10310617/v1)
+
 **Abstract**
 
 Although olfaction (sense of smell) and related structural abnormalities in the brain’s olfactory bulbs are among the first observed symptoms correlated with Alzheimer’s disease, the functional relationship between olfaction and regions of the brain is poorly understood. Understanding olfactory regions of interest is significant for radiologists in differentiating between olfactory symptoms caused by neurodegenerative diseases or other prevalent reasons such as aging.
