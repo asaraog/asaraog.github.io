@@ -19,4 +19,4 @@ See my [full report](/docs/SARAOGEE-UNDERGRADUATERESEARCHOPTIONTHESIS-2016.pdf) 
 
 ## References
 
-Saraogee, Apoorv. 2016. “Engineering a chondrogenic microenvironment to promote MSC chondrogenesis.” Bachelors of Science, Georgia Institute of Technology. http://hdl.handle.net/1853/58470
+Saraogee, Apoorv. 2016. “Engineering a chondrogenic microenvironment to promote MSC chondrogenesis.” Bachelors of Science, Georgia Institute of Technology. https://repository.gatech.edu/entities/publication/e1a6a4ce-050e-4851-80d2-fa4aae3ec6c6
