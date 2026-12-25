@@ -51,3 +51,5 @@ The errors are near-symmetric, 239 citrus trials called cyclohexanone against 26
 ## References
 
 Kato, Mugihiko, Mitsuaki Okutsu, Hiroyuki Kanaya, Kohei Adachi, Kenichi Tomeoka, and Mariko Osaka. 2022. “Spatiotemporal Dynamics of Odor Representations in the Human Brain Revealed by EEG Decoding.” *Proceedings of the National Academy of Sciences* 119 (21): e2114966119. https://doi.org/10.1073/pnas.2114966119.
+
+Saraogee, Apoorv. 2026. “Decoding Odor Identity from EEG with a Stacked CNN-LSTM: Interpretable Spatiotemporal Signal Processing.” Preprint, Research Square. https://doi.org/10.21203/rs.3.rs-10310617/v1.
